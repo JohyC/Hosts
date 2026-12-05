@@ -1,0 +1,46 @@
+# Hosts Start 
+# No resolution for kamaihd.net kamaihd.net
+23.2.95.19                     steamgames.com
+23.2.95.19                     steampowered.com
+23.2.95.19                     steamcommunity.com
+23.220.246.169                 cdn.steampowered.com
+23.220.246.187                 cdn.steampowered.com
+2.21.9.232                     api.steampowered.com
+2.21.9.239                     api.steampowered.com
+2.21.9.230                     api.steampowered.com
+23.220.246.169                 cdn.steampowered.com
+23.220.246.187                 cdn.steampowered.com
+2.17.95.215                    help.steampowered.com
+# No resolution for steampoweredmedia.com steampoweredmedia.com
+23.220.144.196                 cdn.steamcommunity.com
+23.220.144.203                 cdn.steamcommunity.com
+23.220.144.211                 media.steampowered.com
+23.220.144.196                 media.steampowered.com
+23.60.79.131                   store.steampowered.com
+23.220.144.196                 cdn.akamai.steamstatic.com
+23.220.144.211                 cdn.akamai.steamstatic.com
+23.220.144.202                 cdn.store.steampowered.com
+23.220.144.220                 cdn.store.steampowered.com
+36.156.81.209                  store.st.dl.bscstorage.net
+36.156.81.198                  store.st.dl.bscstorage.net
+36.156.81.205                  store.st.dl.bscstorage.net
+36.156.81.202                  store.st.dl.bscstorage.net
+36.156.81.201                  store.st.dl.bscstorage.net
+36.156.81.195                  store.st.dl.bscstorage.net
+36.156.81.210                  store.st.dl.bscstorage.net
+36.156.81.207                  store.st.dl.bscstorage.net
+36.156.81.200                  store.st.dl.bscstorage.net
+23.2.95.19                     storefront.steampowered.com
+67.211.78.196                  store.st.dl.pinyuncloud.com
+67.211.78.196                  media.st.dl.pinyuncloud.com
+23.220.144.220                 store.akamai.steamstatic.com
+23.220.144.202                 store.akamai.steamstatic.com
+23.220.144.203                 steamcommunity-a.akamaihd.net
+23.220.144.196                 steamcommunity-a.akamaihd.net
+23.220.144.203                 community.akamai.steamstatic.com
+23.220.144.196                 community.akamai.steamstatic.com
+
+# Last update at 2026-12-06 04:11:35 (Beijing Time)
+# Star me GitHub url: https://github.com/JohyC/Hosts
+# Hosts End 
+
