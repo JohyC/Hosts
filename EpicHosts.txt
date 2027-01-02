@@ -1,0 +1,99 @@
+# Hosts Start 
+104.19.229.21                  hcaptcha.com
+104.19.230.21                  hcaptcha.com
+174.129.58.160                 epicgames.com
+3.217.108.128                  epicgames.com
+100.59.135.167                 epicgames.com
+104.19.230.21                  js.hcaptcha.com
+104.19.229.21                  js.hcaptcha.com
+104.19.230.21                  imgs.hcaptcha.com
+104.19.229.21                  imgs.hcaptcha.com
+104.18.3.64                    store.epicgames.com
+104.18.2.64                    store.epicgames.com
+162.247.243.30                 bam-cell.nr-data.net
+::ffff:162.247.243.30          bam-cell.nr-data.net
+3.175.34.120                   cdn.unrealengine.com
+3.175.34.53                    cdn.unrealengine.com
+3.175.34.112                   cdn.unrealengine.com
+3.175.34.99                    cdn.unrealengine.com
+162.247.243.39                 js-agent.newrelic.com
+2602:816:5001::39              js-agent.newrelic.com
+184.25.61.185                  cdn1.unrealengine.com
+184.25.61.185                  cdn2.unrealengine.com
+104.18.20.177                  docs.unrealengine.com
+104.18.21.177                  docs.unrealengine.com
+3.169.173.23                   download.epicgames.com
+3.169.173.17                   download.epicgames.com
+3.169.173.25                   download.epicgames.com
+3.169.173.50                   download.epicgames.com
+2600:9000:2918:5a00:10:e3cf:3100:93a1 download.epicgames.com
+2600:9000:2918:f800:10:e3cf:3100:93a1 download.epicgames.com
+2600:9000:2918:f000:10:e3cf:3100:93a1 download.epicgames.com
+2600:9000:2918:5600:10:e3cf:3100:93a1 download.epicgames.com
+2600:9000:2918:6800:10:e3cf:3100:93a1 download.epicgames.com
+2600:9000:2918:2c00:10:e3cf:3100:93a1 download.epicgames.com
+2600:9000:2918:2200:10:e3cf:3100:93a1 download.epicgames.com
+2600:9000:2918:4600:10:e3cf:3100:93a1 download.epicgames.com
+44.198.223.77                  tracking.epicgames.com
+54.90.22.27                    tracking.epicgames.com
+100.55.123.104                 tracking.epicgames.com
+104.19.230.21                  newassets.hcaptcha.com
+104.19.229.21                  newassets.hcaptcha.com
+# No resolution for download2.epicgames.com download2.epicgames.com
+# No resolution for download3.epicgames.com download3.epicgames.com
+# No resolution for download4.epicgames.com download4.epicgames.com
+18.65.238.21                   media-cdn.epicgames.com
+18.65.238.125                  media-cdn.epicgames.com
+18.65.238.68                   media-cdn.epicgames.com
+18.65.238.36                   media-cdn.epicgames.com
+44.192.242.218                 perf.store.on.epicgames.com
+3.227.33.225                   perf.store.on.epicgames.com
+18.205.88.35                   perf.store.on.epicgames.com
+# No resolution for merchantpool1.epicgames.com merchantpool1.epicgames.com
+# No resolution for store-launcher.epicgames.com store-launcher.epicgames.com
+198.217.251.250                songbird.cardinalcommerce.com
+198.217.251.251                songbird.cardinalcommerce.com
+2606:4700::c6d9:fbfb           songbird.cardinalcommerce.com
+2606:4700::c6d9:fbfa           songbird.cardinalcommerce.com
+184.25.244.237                 store-content.ak.epicgames.com
+2600:1409:9800:1a80::3b63      store-content.ak.epicgames.com
+2600:1409:9800:1a87::3b63      store-content.ak.epicgames.com
+104.18.14.62                   static-assets-prod.epicgames.com
+104.18.15.62                   static-assets-prod.epicgames.com
+104.18.15.62                   static-assets-prod.epicgames.com
+104.18.14.62                   static-assets-prod.epicgames.com
+23.192.228.149                 epicgames-download1.akamaized.net
+23.192.228.146                 epicgames-download1.akamaized.net
+2600:1406:2e00:62::172e:d8a0   epicgames-download1.akamaized.net
+2600:1406:2e00:62::172e:d88b   epicgames-download1.akamaized.net
+23.198.146.155                 store-content-ipv4.ak.epicgames.com
+# No resolution for talon-website-prod.ak.epicgames.com talon-website-prod.ak.epicgames.com
+104.18.22.33                   talon-service-prod.ecosec.on.epicgames.com
+104.18.23.33                   talon-service-prod.ecosec.on.epicgames.com
+104.18.22.33                   talon-website-prod.ecosec.on.epicgames.com
+104.18.23.33                   talon-website-prod.ecosec.on.epicgames.com
+23.198.146.155                 store-site-backend-static.ak.epicgames.com
+2600:1409:9800:1a87::3b63      store-site-backend-static.ak.epicgames.com
+2600:1409:9800:1a80::3b63      store-site-backend-static.ak.epicgames.com
+34.198.170.40                  account-public-service-prod03.ol.epicgames.com
+34.226.109.157                 account-public-service-prod03.ol.epicgames.com
+32.201.110.53                  account-public-service-prod03.ol.epicgames.com
+32.199.90.255                  account-public-service-prod03.ol.epicgames.com
+32.198.190.96                  account-public-service-prod03.ol.epicgames.com
+44.198.39.13                   account-public-service-prod03.ol.epicgames.com
+3.228.184.184                  account-public-service-prod03.ol.epicgames.com
+98.95.143.17                   account-public-service-prod03.ol.epicgames.com
+143.204.160.79                 epic-social-social-modules-prod.ol.epicgames.com
+143.204.160.40                 epic-social-social-modules-prod.ol.epicgames.com
+143.204.160.114                epic-social-social-modules-prod.ol.epicgames.com
+143.204.160.5                  epic-social-social-modules-prod.ol.epicgames.com
+100.63.58.131                  eulatracking-public-service-prod06.ol.epicgames.com
+3.218.109.34                   eulatracking-public-service-prod06.ol.epicgames.com
+54.235.9.44                    eulatracking-public-service-prod06.ol.epicgames.com
+# No resolution for assets-hcaptcha-proxy-service-prod.ak.epicgames.com assets-hcaptcha-proxy-service-prod.ak.epicgames.com
+43.159.0.230                   weighted-zh-eulatracking-public-service-prod06.ol.epicgames.com
+
+# Last update at 2027-01-02 21:21:12 (Beijing Time)
+# Star me GitHub url: https://github.com/JohyC/Hosts
+# Hosts End 
+
